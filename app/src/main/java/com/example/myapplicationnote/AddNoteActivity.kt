@@ -6,6 +6,7 @@ import android.widget.EditText
 import androidx.appcompat.app.AppCompatActivity
 
 class AddNoteActivity : AppCompatActivity() {
+    //punya diva
     private lateinit var titleInput: EditText
     private lateinit var contentInput: EditText
     private lateinit var priorityInput: EditText
