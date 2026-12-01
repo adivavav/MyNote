@@ -17,6 +17,7 @@ Open the root Gradle project in Android Studio. Sync dependencies, select an emu
 ## User Flow and Note Model
 
 ```mermaid
+%%{init: {"theme": "neutral"}}%%
 flowchart TD
     A["Open the notes list"] --> B["Open Add Note"]
     B --> C["Enter title, content and priority"]
